@@ -114,11 +114,6 @@ export function LoginModal({ open, onClose }: { open: boolean; onClose: () => vo
           {loading ? "Verifying…" : cooldown > 0 ? `Wait ${mmss(cooldown)}` : "Sign in"}
         </Button>
 
-        <p className="text-[11px] text-muted leading-relaxed text-center">
-          Protected by brute-force rate limiting and account lockout.
-          <br />
-          Seeded admin: <span className="text-fg font-medium">superadmin@atomcode.dev</span>
-        </p>
       </form>
     </Modal>
   );
