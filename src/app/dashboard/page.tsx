@@ -69,7 +69,7 @@ export default function DashboardPage() {
           <h1 className="text-xl font-bold tracking-tight">Dashboard</h1>
           <p className="text-sm text-muted mt-0.5">Overview of the last 30 days</p>
         </div>
-        {stats && (
+        {/* {stats && (
           <div className="hidden md:flex items-center gap-3">
             <AnimatedCircularProgressBar
               value={
@@ -88,7 +88,7 @@ export default function DashboardPage() {
               </p>
             </div>
           </div>
-        )}
+        )} */}
         <Link
           href="/dashboard/certificates?issue=1"
           className="inline-flex items-center gap-2 h-9.5 px-4 text-sm font-medium bg-brand text-white shadow-brand hover:bg-brandstrong border border-transparent rounded-[2px] transition-colors"

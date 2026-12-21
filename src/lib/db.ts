@@ -5,14 +5,23 @@ import postgres from "postgres";
 import bcrypt from "bcryptjs";
 import seedTemplatesJson from "./seed-templates.json";
 
+const databaseUrl = process.env.DATABASE_URL ?? "";
+const sslMode = databaseUrl ? new URL(databaseUrl).searchParams.get("sslmode") : null;
+const ssl =
+  sslMode === "require" ||
+  sslMode === "allow" ||
+  sslMode === "prefer" ||
+  sslMode === "verify-full"
+    ? sslMode
+    : false;
+
 /**
- * Postgres (Neon) client.
- * - prepare:false → unnamed statements, required behind Neon's PgBouncer pooler.
- * - ssl "require" per the Neon connection string.
+ * Postgres client. `prepare: false` uses unnamed statements, required behind
+ * PgBouncer. SSL is enabled only when requested by the connection URL.
  */
-export const sql = postgres(process.env.DATABASE_URL ?? "", {
+export const sql = postgres(databaseUrl, {
   prepare: false,
-  ssl: "require",
+  ssl,
   max: 5,
   idle_timeout: 30,
   connect_timeout: 15,

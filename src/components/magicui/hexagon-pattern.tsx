@@ -70,7 +70,7 @@ function hexPoints(
   direction: "horizontal" | "vertical"
 ): string {
   return hexVertexList(cx, cy, r, direction)
-    .map(([px, py]) => `${px},${py}`)
+    .map(([px, py]) => `${px.toFixed(6)},${py.toFixed(6)}`)
     .join(" ")
 }
 

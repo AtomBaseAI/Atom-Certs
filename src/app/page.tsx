@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import {
-  Atom, BadgeCheck, Ban, Clock, FileQuestion, LayoutDashboard, LogIn,
+  BadgeCheck, Ban, Clock, FileQuestion, LayoutDashboard, LogIn,
   Moon, Search, ShieldCheck, Sun, X,
 } from "lucide-react";
 import { Button, Card, Modal, Progress, useToast } from "@/components/ui";;
@@ -157,8 +157,8 @@ export default function HomePage() {
       {/* brand + verification */}
       <main className="w-full max-w-xl flex flex-col items-center text-center">
         <div className="flex items-center gap-3 anim-fade-up">
-          <div className="size-12 bg-gradient-to-br from-brand to-brandstrong shadow-brand rounded-[2px] flex items-center justify-center text-white">
-            <Atom size={26} />
+          <div className="size-12 bg-gradient-to-br from-brand to-brandstrong/30  shadow-brand rounded-[2px] flex items-center justify-center text-white">
+            <img src="/icon.png" alt="" className="size-7 object-contain" />
           </div>
           <div className="text-left">
             <h1 className="text-2xl font-bold tracking-tight leading-none">Atom Certs</h1>
