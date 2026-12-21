@@ -1,0 +1,191 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ---- Atom Certs design tokens ---- */
+:root {
+  --bg: #f4f2f8;
+  --surface: #ffffff;
+  --surface-2: #f8f6fb;
+  --surface-3: #efecf5;
+  --fg: #17131f;
+  --muted: #6f6880;
+  --line: #e5e1ee;
+  --line-strong: #d3cdE0;
+  --brand: #7700ff;
+  --brand-strong: #5e00cc;
+  --brand-soft: rgba(119, 0, 255, 0.08);
+  --brand-soft-2: rgba(119, 0, 255, 0.15);
+  --ok: #0c8a62;
+  --ok-soft: rgba(12, 138, 98, 0.1);
+  --warn: #a86800;
+  --warn-soft: rgba(196, 130, 0, 0.14);
+  --danger: #cf284e;
+  --danger-soft: rgba(207, 40, 78, 0.1);
+  --shadow-sm: 0 1px 2px rgba(18, 10, 34, 0.05), 0 1px 4px rgba(18, 10, 34, 0.07);
+  --shadow-md: 0 2px 6px rgba(18, 10, 34, 0.07), 0 8px 24px rgba(18, 10, 34, 0.09);
+  --shadow-lg: 0 4px 12px rgba(18, 10, 34, 0.1), 0 16px 48px rgba(18, 10, 34, 0.14);
+  --shadow-brand: 0 2px 8px rgba(119, 0, 255, 0.35), 0 6px 20px rgba(119, 0, 255, 0.22);
+  color-scheme: light;
+}
+
+.dark {
+  --bg: #0c0913;
+  --surface: #14101f;
+  --surface-2: #191327;
+  --surface-3: #221a35;
+  --fg: #efeaf8;
+  --muted: #9c93b3;
+  --line: #272040;
+  --line-strong: #3a2f58;
+  --brand: #8b33ff;
+  --brand-strong: #7700ff;
+  --brand-soft: rgba(139, 51, 255, 0.12);
+  --brand-soft-2: rgba(139, 51, 255, 0.22);
+  --ok: #2fbf8f;
+  --ok-soft: rgba(47, 191, 143, 0.12);
+  --warn: #e2a33e;
+  --warn-soft: rgba(226, 163, 62, 0.14);
+  --danger: #f0567a;
+  --danger-soft: rgba(240, 86, 122, 0.14);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4), 0 1px 4px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 2px 6px rgba(0, 0, 0, 0.45), 0 8px 24px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 4px 12px rgba(0, 0, 0, 0.5), 0 16px 48px rgba(0, 0, 0, 0.45);
+  --shadow-brand: 0 2px 8px rgba(119, 0, 255, 0.5), 0 6px 20px rgba(119, 0, 255, 0.3);
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface2: var(--surface-2);
+  --color-surface3: var(--surface-3);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-linestrong: var(--line-strong);
+  --color-brand: var(--brand);
+  --color-brandstrong: var(--brand-strong);
+  --color-brandsoft: var(--brand-soft);
+  --color-brandsoft2: var(--brand-soft-2);
+  --color-ok: var(--ok);
+  --color-oksoft: var(--ok-soft);
+  --color-warn: var(--warn);
+  --color-warnsoft: var(--warn-soft);
+  --color-danger: var(--danger);
+  --color-dangersoft: var(--danger-soft);
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, "Courier New", monospace;
+  --shadow-sm: var(--shadow-sm);
+  --shadow-md: var(--shadow-md);
+  --shadow-lg: var(--shadow-lg);
+  --shadow-brand: var(--shadow-brand);
+}
+
+/* Square edges everywhere: all radius utilities resolve to 2px */
+@theme {
+  --radius-xs: 2px;
+  --radius-sm: 2px;
+  --radius-md: 2px;
+  --radius-lg: 2px;
+  --radius-xl: 2px;
+  --radius-2xl: 3px;
+  --radius-3xl: 3px;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--line-strong) transparent;
+}
+
+::selection {
+  background: var(--brand-soft-2);
+}
+
+/* ---- animations ---- */
+@keyframes atom-fade-up {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes atom-scale-in {
+  from { opacity: 0; transform: scale(0.96); }
+  to { opacity: 1; transform: scale(1); }
+}
+@keyframes atom-shake {
+  10%, 90% { transform: translateX(-1px); }
+  20%, 80% { transform: translateX(2px); }
+  30%, 50%, 70% { transform: translateX(-3px); }
+  40%, 60% { transform: translateX(3px); }
+}
+@keyframes atom-shimmer {
+  0% { background-position: -400px 0; }
+  100% { background-position: 400px 0; }
+}
+@keyframes atom-indeterminate {
+  0% { left: -35%; right: 100%; }
+  60% { left: 100%; right: -20%; }
+  100% { left: 100%; right: -20%; }
+}
+@keyframes atom-spin {
+  to { transform: rotate(360deg); }
+}
+@keyframes atom-timer {
+  from { width: 100%; }
+  to { width: 0%; }
+}
+
+.anim-fade-up { animation: atom-fade-up 0.35s cubic-bezier(0.16, 1, 0.3, 1) both; }
+.anim-scale-in { animation: atom-scale-in 0.18s cubic-bezier(0.16, 1, 0.3, 1) both; }
+.anim-shake { animation: atom-shake 0.5s cubic-bezier(0.36, 0.07, 0.19, 0.97) both; }
+.anim-spin { animation: atom-spin 0.7s linear infinite; }
+
+.skeleton {
+  background: linear-gradient(90deg, var(--surface-2) 25%, var(--surface-3) 50%, var(--surface-2) 75%);
+  background-size: 800px 100%;
+  animation: atom-shimmer 1.4s linear infinite;
+}
+
+/* inputs */
+input, textarea, select, button {
+  font-family: inherit;
+}
+:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 1px;
+}
+
+/* number inputs: keep them compact */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  height: 1.4rem;
+}
+
+/* ---- Magic UI animated theme toggler (View Transitions API) ---- */
+::view-transition-group(root) {
+  animation-duration: var(--magicui-theme-toggle-vt-duration, 400ms);
+  animation-timing-function: ease-in-out;
+}
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+::view-transition-old(root) {
+  z-index: 1;
+}
+::view-transition-new(root) {
+  z-index: 2147483646;
+}
+html[data-magicui-theme-vt="active"]::view-transition-old(root),
+html[data-magicui-theme-vt="active"]::view-transition-new(root) {
+  clip-path: var(--magicui-theme-vt-clip-from);
+}
+html[data-magicui-theme-vt="active"]::view-transition-old(root) {
+  clip-path: none;
+}

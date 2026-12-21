@@ -1,0 +1,10 @@
+import postgres from "postgres";
+const url = "postgresql://atomcode_owner:T7nvjEp3QVGZ@ep-dry-tree-a1aftbgw-pooler.ap-southeast-1.aws.neon.tech/temp-certs?sslmode=require";
+const sql = postgres(url, { prepare: false, max: 2, connect_timeout: 15 });
+const t0 = Date.now();
+const v = await sql`select version() as v, current_database() as db`;
+console.log("connected in", Date.now() - t0, "ms");
+console.log(v[0].v.slice(0, 60), "| db:", v[0].db);
+const tables = await sql`select tablename from pg_tables where schemaname='public'`;
+console.log("existing tables:", tables.map(t => t.tablename).join(", ") || "(none)");
+await sql.end();
