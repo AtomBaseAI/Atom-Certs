@@ -11,8 +11,7 @@ and fill in the values:
 
 | Variable | Used by | Notes |
 | --- | --- | --- |
-| `DATABASE_URL` | app runtime, `prisma db seed`, `prisma studio` | Neon **pooler** endpoint (port 5432, `sslmode=require`) |
-| `DIRECT_DATABASE_URL` | `prisma migrate deploy` / `db push` | Neon **direct** endpoint (no `-pooler` in host) — advisory locks fail behind PgBouncer |
+| `DATABASE_URL` | app runtime, Prisma CLI, migrations, seed, and studio | PostgreSQL connection URL (`sslmode=require` for Neon) |
 | `SESSION_SECRET` | session cookies | 32+ random bytes hex |
 | `DEMO_SEED` | boot seed | `1` to also seed 68 demo certificates (dev only by default) |
 | `SEED_ADMIN_EMAIL` / `SEED_ADMIN_PASSWORD` | seed | overrides the default super-admin bootstrap |

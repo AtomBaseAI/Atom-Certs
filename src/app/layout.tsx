@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   title: "Atom Certs — Certificate Issuing Platform",
   description:
     "Issue, verify and analyze digital certificates. Design A4 templates, generate single or bulk PDFs, and make every certificate publicly verifiable.",
-  icons: { icon: "/icon.svg" },
+  icons: { icon: "/icon.png" },
 };
 
 // Applies the saved theme before first paint to avoid flashing

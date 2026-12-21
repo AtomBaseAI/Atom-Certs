@@ -16,7 +16,6 @@ COPY --from=deps /app/node_modules ./node_modules
 COPY . .
 # DATABASE_URL is only needed at runtime; a placeholder keeps the build hermetic.
 ENV DATABASE_URL=postgresql://build:placeholder@localhost:5432/build?sslmode=disable
-ENV DIRECT_DATABASE_URL=postgresql://build:placeholder@localhost:5432/build?sslmode=disable
 ENV SESSION_SECRET=build-placeholder-secret-not-used-at-runtime
 ENV NEXT_TELEMETRY_DISABLED=1
 RUN npm run build

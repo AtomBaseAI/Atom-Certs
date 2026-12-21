@@ -5,14 +5,12 @@
 // Usage: npm run db:seed   (reads DATABASE_URL from .env, runs via prisma db seed)
 import fs from "node:fs";
 import path from "node:path";
-import { createRequire } from "node:module";
 import bcrypt from "bcryptjs";
-
-const require = createRequire("/home/z/my-project/atom-certs/package.json");
-const postgres = require("postgres");
+import postgres from "postgres";
+import { fileURLToPath } from "node:url";
 
 // prisma db seed runs with cwd = prisma/; resolve app paths absolutely
-const APP = "/home/z/my-project/atom-certs";
+const APP = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const TEMPLATES_JSON = process.env.SEED_TEMPLATES_JSON ?? path.join(APP, "src", "lib", "seed-templates.json");
 
 // Admin bootstrap: override via env for real production deployments
@@ -26,9 +24,15 @@ if (!url) {
   process.exit(1);
 }
 
-const mod = require("postgres");
-const postgresFn = typeof mod === "function" ? mod : mod.default;
-const sql = postgresFn(url, { prepare: false, ssl: "require", max: 1, connect_timeout: 15 });
+const databaseUrl = new URL(url);
+const sslMode = databaseUrl.searchParams.get("sslmode");
+const requiresSsl = sslMode === "require" || sslMode === "verify-full" || sslMode === "verify-ca";
+const sql = postgres(url, {
+  prepare: false,
+  ssl: requiresSsl ? "require" : false,
+  max: 1,
+  connect_timeout: 15,
+});
 
 const templates = JSON.parse(fs.readFileSync(TEMPLATES_JSON, "utf8"));
 if (!Array.isArray(templates) || templates.length === 0) {
