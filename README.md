@@ -2,7 +2,8 @@
 
 A full-stack Next.js application for designing, issuing, verifying and revoking
 digital certificates. Built with Next.js 16 (App Router), React 19, Tailwind v4,
-SQLite (`node:sqlite`), pdf-lib, JSZip and Recharts.
+PostgreSQL on Neon (postgres.js runtime + **Prisma** migrations/seed), pdf-lib,
+JSZip and Recharts. See [DEPLOY.md](./DEPLOY.md) for production deployment.
 
 ## Admin credentials
 
@@ -51,10 +52,15 @@ dashboard is admin-only. Change the password in **Dashboard → Settings**.
 
 ```bash
 npm run dev                 # dev server on :3000
-node scripts/seed.mjs       # seed admin + 3 templates + 68 demo certificates (idempotent)
-node scripts/seed.mjs --force   # wipe and reseed everything
-node scripts/e2e-test.sh    # end-to-end API test suite (server must be running)
+npm run build               # production build (includes type-check + lint)
+npm start                   # run the production build
+npm run db:migrate:deploy   # apply Prisma migrations (creates schema)
+npm run db:seed             # admin + org setting + ALL 13 templates (idempotent)
+npm run db:migrate:status   # migration status
+npm run db:studio           # Prisma Studio GUI
 ```
 
-Data lives in `data/atom-certs.db` (SQLite). Demo certificates are flagged and can
-be removed from **Settings → Data** without touching real ones.
+Data lives in PostgreSQL (Neon). On a fresh database the app boot-seeds the same
+set as `db:seed` (admin, organization setting, 13 templates); the 68 demo
+certificates are seeded in dev only (or with `DEMO_SEED=1`) and can be removed
+from **Settings → Data** without touching real ones.

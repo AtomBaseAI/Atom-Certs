@@ -1,0 +1,2236 @@
+[
+  {
+    "name": "Aurora Violet",
+    "orientation": "landscape",
+    "background": {
+      "type": "gradient",
+      "gradient": {
+        "angle": 135,
+        "stops": [
+          {
+            "color": "#150b2e",
+            "pos": 0
+          },
+          {
+            "color": "#2a1258",
+            "pos": 45
+          },
+          {
+            "color": "#5b1bb8",
+            "pos": 100
+          }
+        ]
+      }
+    },
+    "elements": [
+      {
+        "id": "aurora-violet-rect-1",
+        "type": "rect",
+        "x": 30,
+        "y": 30,
+        "w": 781.89,
+        "h": 535.28,
+        "stroke": "#b78cff",
+        "strokeWidth": 1.5
+      },
+      {
+        "id": "aurora-violet-rect-2",
+        "type": "rect",
+        "x": 42,
+        "y": 42,
+        "w": 757.89,
+        "h": 511.28,
+        "stroke": "#4d2a86",
+        "strokeWidth": 0.8
+      },
+      {
+        "id": "aurora-violet-text-3",
+        "type": "text",
+        "x": 170.94,
+        "y": 118,
+        "w": 500,
+        "text": "CERTIFICATE OF COMPLETION",
+        "fontSize": 26,
+        "fontFamily": "sans",
+        "bold": true,
+        "color": "#e6d5ff",
+        "align": "center",
+        "lineHeight": 1.2
+      },
+      {
+        "id": "aurora-violet-text-4",
+        "type": "text",
+        "x": 220.94,
+        "y": 176,
+        "w": 400,
+        "text": "This certificate is proudly presented to",
+        "fontSize": 14,
+        "fontFamily": "sans",
+        "color": "#b9a3e8",
+        "align": "center"
+      },
+      {
+        "id": "aurora-violet-text-5",
+        "type": "text",
+        "x": 120.94,
+        "y": 212,
+        "w": 600,
+        "text": "{{name}}",
+        "fontSize": 54,
+        "fontFamily": "serif",
+        "bold": true,
+        "color": "#ffffff",
+        "align": "center",
+        "lineHeight": 1.15
+      },
+      {
+        "id": "aurora-violet-rect-6",
+        "type": "rect",
+        "x": 320.94,
+        "y": 300,
+        "w": 200,
+        "h": 2,
+        "fill": "#9d5cff"
+      },
+      {
+        "id": "aurora-violet-text-7",
+        "type": "text",
+        "x": 220.94,
+        "y": 318,
+        "w": 400,
+        "text": "for successfully completing the program",
+        "fontSize": 14,
+        "fontFamily": "sans",
+        "color": "#b9a3e8",
+        "align": "center"
+      },
+      {
+        "id": "aurora-violet-text-8",
+        "type": "text",
+        "x": 170.94,
+        "y": 346,
+        "w": 500,
+        "text": "{{course}}",
+        "fontSize": 26,
+        "fontFamily": "sans",
+        "bold": true,
+        "color": "#e9ddff",
+        "align": "center",
+        "lineHeight": 1.25
+      },
+      {
+        "id": "aurora-violet-text-9",
+        "type": "text",
+        "x": 220.94,
+        "y": 424,
+        "w": 400,
+        "text": "Issued on {{issuedAt}}",
+        "fontSize": 12,
+        "fontFamily": "sans",
+        "color": "#a48fd0",
+        "align": "center"
+      },
+      {
+        "id": "aurora-violet-text-10",
+        "type": "text",
+        "x": 220.94,
+        "y": 446,
+        "w": 400,
+        "text": "{{certId}}",
+        "fontSize": 12,
+        "fontFamily": "mono",
+        "color": "#a48fd0",
+        "align": "center"
+      },
+      {
+        "id": "aurora-violet-text-11",
+        "type": "text",
+        "x": 220.94,
+        "y": 486,
+        "w": 400,
+        "text": "{{organization}}",
+        "fontSize": 18,
+        "fontFamily": "serif",
+        "bold": true,
+        "color": "#ffffff",
+        "align": "center"
+      },
+      {
+        "id": "aurora-violet-text-12",
+        "type": "text",
+        "x": 220.94,
+        "y": 516,
+        "w": 400,
+        "text": "Valid until {{expiresAt}}",
+        "fontSize": 11,
+        "fontFamily": "sans",
+        "color": "#8f76c4",
+        "align": "center"
+      },
+      {
+        "id": "aurora-violet-qr-13",
+        "type": "qr",
+        "x": 735,
+        "y": 470,
+        "w": 70,
+        "h": 70,
+        "dark": "#ffffff"
+      }
+    ]
+  },
+  {
+    "name": "Classic Gold",
+    "orientation": "landscape",
+    "background": {
+      "type": "color",
+      "color": "#fbf8ef"
+    },
+    "elements": [
+      {
+        "id": "classic-gold-rect-14",
+        "type": "rect",
+        "x": 26,
+        "y": 26,
+        "w": 789.89,
+        "h": 543.28,
+        "stroke": "#b08d3e",
+        "strokeWidth": 3
+      },
+      {
+        "id": "classic-gold-rect-15",
+        "type": "rect",
+        "x": 38,
+        "y": 38,
+        "w": 765.89,
+        "h": 519.28,
+        "stroke": "#dfc793",
+        "strokeWidth": 1
+      },
+      {
+        "id": "classic-gold-text-16",
+        "type": "text",
+        "x": 170.94,
+        "y": 108,
+        "w": 500,
+        "text": "CERTIFICATE",
+        "fontSize": 52,
+        "fontFamily": "serif",
+        "bold": true,
+        "color": "#233459",
+        "align": "center"
+      },
+      {
+        "id": "classic-gold-text-17",
+        "type": "text",
+        "x": 220.94,
+        "y": 182,
+        "w": 400,
+        "text": "OF ACHIEVEMENT",
+        "fontSize": 18,
+        "fontFamily": "serif",
+        "bold": true,
+        "color": "#9a7b2e",
+        "align": "center"
+      },
+      {
+        "id": "classic-gold-text-18",
+        "type": "text",
+        "x": 220.94,
+        "y": 226,
+        "w": 400,
+        "text": "This certificate is awarded to",
+        "fontSize": 13,
+        "fontFamily": "serif",
+        "color": "#6b6353",
+        "align": "center"
+      },
+      {
+        "id": "classic-gold-text-19",
+        "type": "text",
+        "x": 120.94,
+        "y": 252,
+        "w": 600,
+        "text": "{{name}}",
+        "fontSize": 46,
+        "fontFamily": "serif",
+        "bold": true,
+        "italic": true,
+        "color": "#233459",
+        "align": "center"
+      },
+      {
+        "id": "classic-gold-rect-20",
+        "type": "rect",
+        "x": 310.94,
+        "y": 322,
+        "w": 220,
+        "h": 2,
+        "fill": "#c9a855"
+      },
+      {
+        "id": "classic-gold-text-21",
+        "type": "text",
+        "x": 220.94,
+        "y": 338,
+        "w": 400,
+        "text": "for outstanding achievement in",
+        "fontSize": 13,
+        "fontFamily": "serif",
+        "color": "#6b6353",
+        "align": "center"
+      },
+      {
+        "id": "classic-gold-text-22",
+        "type": "text",
+        "x": 170.94,
+        "y": 362,
+        "w": 500,
+        "text": "{{course}}",
+        "fontSize": 24,
+        "fontFamily": "sans",
+        "bold": true,
+        "color": "#2d4470",
+        "align": "center",
+        "lineHeight": 1.3
+      },
+      {
+        "id": "classic-gold-text-23",
+        "type": "text",
+        "x": 90,
+        "y": 470,
+        "w": 250,
+        "text": "Date: {{issuedAt}}",
+        "fontSize": 12,
+        "fontFamily": "serif",
+        "color": "#6b6353",
+        "align": "left"
+      },
+      {
+        "id": "classic-gold-text-24",
+        "type": "text",
+        "x": 90,
+        "y": 492,
+        "w": 250,
+        "text": "Certificate ID: {{certId}}",
+        "fontSize": 11,
+        "fontFamily": "mono",
+        "color": "#8a8065",
+        "align": "left"
+      },
+      {
+        "id": "classic-gold-rect-25",
+        "type": "rect",
+        "x": 520,
+        "y": 470,
+        "w": 180,
+        "h": 1.5,
+        "fill": "#c9a855"
+      },
+      {
+        "id": "classic-gold-text-26",
+        "type": "text",
+        "x": 470,
+        "y": 476,
+        "w": 280,
+        "text": "{{organization}}",
+        "fontSize": 14,
+        "fontFamily": "serif",
+        "bold": true,
+        "color": "#233459",
+        "align": "center"
+      },
+      {
+        "id": "classic-gold-text-27",
+        "type": "text",
+        "x": 470,
+        "y": 496,
+        "w": 280,
+        "text": "Authorized Signature",
+        "fontSize": 11,
+        "fontFamily": "serif",
+        "italic": true,
+        "color": "#6b6353",
+        "align": "center"
+      },
+      {
+        "id": "classic-gold-qr-28",
+        "type": "qr",
+        "x": 700,
+        "y": 440,
+        "w": 80,
+        "h": 80,
+        "dark": "#233459"
+      }
+    ]
+  },
+  {
+    "name": "Minimal Violet — Portrait",
+    "orientation": "portrait",
+    "background": {
+      "type": "color",
+      "color": "#ffffff"
+    },
+    "elements": [
+      {
+        "id": "minimal-violet-portrait-rect-29",
+        "type": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 841.89,
+        "fill": "#7700ff"
+      },
+      {
+        "id": "minimal-violet-portrait-text-30",
+        "type": "text",
+        "x": 64,
+        "y": 90,
+        "w": 300,
+        "text": "ATOM CERTS",
+        "fontSize": 13,
+        "fontFamily": "sans",
+        "bold": true,
+        "color": "#7700ff",
+        "align": "left"
+      },
+      {
+        "id": "minimal-violet-portrait-text-31",
+        "type": "text",
+        "x": 64,
+        "y": 120,
+        "w": 460,
+        "text": "Certificate of Completion",
+        "fontSize": 36,
+        "fontFamily": "serif",
+        "bold": true,
+        "color": "#17131f",
+        "align": "left",
+        "lineHeight": 1.2
+      },
+      {
+        "id": "minimal-violet-portrait-text-32",
+        "type": "text",
+        "x": 64,
+        "y": 196,
+        "w": 300,
+        "text": "This certifies that",
+        "fontSize": 14,
+        "fontFamily": "sans",
+        "color": "#6f6880",
+        "align": "left"
+      },
+      {
+        "id": "minimal-violet-portrait-text-33",
+        "type": "text",
+        "x": 64,
+        "y": 222,
+        "w": 460,
+        "text": "{{name}}",
+        "fontSize": 40,
+        "fontFamily": "sans",
+        "bold": true,
+        "color": "#17131f",
+        "align": "left",
+        "lineHeight": 1.15
+      },
+      {
+        "id": "minimal-violet-portrait-text-34",
+        "type": "text",
+        "x": 64,
+        "y": 286,
+        "w": 300,
+        "text": "has successfully completed",
+        "fontSize": 14,
+        "fontFamily": "sans",
+        "color": "#6f6880",
+        "align": "left"
+      },
+      {
+        "id": "minimal-violet-portrait-text-35",
+        "type": "text",
+        "x": 64,
+        "y": 312,
+        "w": 460,
+        "text": "{{course}}",
+        "fontSize": 22,
+        "fontFamily": "sans",
+        "bold": true,
+        "color": "#5e00cc",
+        "align": "left",
+        "lineHeight": 1.3
+      },
+      {
+        "id": "minimal-violet-portrait-text-36",
+        "type": "text",
+        "x": 64,
+        "y": 366,
+        "w": 440,
+        "text": "a professional program combining hands-on practice, mentor-led reviews and a capstone project, with all assessments passed to the required standard.",
+        "fontSize": 12.5,
+        "fontFamily": "sans",
+        "color": "#6f6880",
+        "align": "left",
+        "lineHeight": 1.6
+      },
+      {
+        "id": "minimal-violet-portrait-rect-37",
+        "type": "rect",
+        "x": 64,
+        "y": 452,
+        "w": 120,
+        "h": 1.5,
+        "fill": "#7700ff"
+      },
+      {
+        "id": "minimal-violet-portrait-text-38",
+        "type": "text",
+        "x": 64,
+        "y": 478,
+        "w": 400,
+        "text": "ISSUED {{issuedAt}}",
+        "fontSize": 11,
+        "fontFamily": "sans",
+        "bold": true,
+        "color": "#17131f",
+        "align": "left"
+      },
+      {
+        "id": "minimal-violet-portrait-text-39",
+        "type": "text",
+        "x": 64,
+        "y": 498,
+        "w": 400,
+        "text": "VALID UNTIL {{expiresAt}}",
+        "fontSize": 11,
+        "fontFamily": "sans",
+        "color": "#6f6880",
+        "align": "left"
+      },
+      {
+        "id": "minimal-violet-portrait-text-40",
+        "type": "text",
+        "x": 64,
+        "y": 518,
+        "w": 400,
+        "text": "{{certId}}",
+        "fontSize": 11,
+        "fontFamily": "mono",
+        "color": "#6f6880",
+        "align": "left"
+      },
+      {
+        "id": "minimal-violet-portrait-text-41",
+        "type": "text",
+        "x": 64,
+        "y": 756,
+        "w": 300,
+        "text": "{{organization}}",
+        "fontSize": 13,
+        "fontFamily": "sans",
+        "bold": true,
+        "color": "#17131f",
+        "align": "left"
+      },
+      {
+        "id": "minimal-violet-portrait-text-42",
+        "type": "text",
+        "x": 64,
+        "y": 776,
+        "w": 320,
+        "text": "Verify authenticity at the address encoded in this QR code",
+        "fontSize": 10,
+        "fontFamily": "sans",
+        "color": "#9c93ad",
+        "align": "left",
+        "lineHeight": 1.5
+      },
+      {
+        "id": "minimal-violet-portrait-qr-43",
+        "type": "qr",
+        "x": 460,
+        "y": 700,
+        "w": 80,
+        "h": 80,
+        "dark": "#17131f"
+      }
+    ]
+  },
+  {
+    "name": "Emerald Prestige",
+    "orientation": "landscape",
+    "background": {
+      "type": "color",
+      "color": "#0d3b2e"
+    },
+    "elements": [
+      {
+        "id": "emerald-prestige-rect-44",
+        "type": "rect",
+        "x": 24,
+        "y": 24,
+        "w": 793.89,
+        "h": 547.28,
+        "fill": "none",
+        "stroke": "#c9a855",
+        "strokeWidth": 2
+      },
+      {
+        "id": "emerald-prestige-rect-45",
+        "type": "rect",
+        "x": 32,
+        "y": 32,
+        "w": 777.89,
+        "h": 531.28,
+        "fill": "none",
+        "stroke": "#c9a85566",
+        "strokeWidth": 1
+      },
+      {
+        "id": "emerald-prestige-text-46",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "verdana",
+        "x": 120,
+        "y": 84,
+        "w": 601.89,
+        "text": "ATOM CODE ACADEMY",
+        "fontSize": 13,
+        "bold": true,
+        "color": "#c9a855"
+      },
+      {
+        "id": "emerald-prestige-text-47",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "garamond",
+        "x": 120,
+        "y": 126,
+        "w": 601.89,
+        "text": "Certificate of Excellence",
+        "fontSize": 44,
+        "bold": true,
+        "color": "#f5efdf"
+      },
+      {
+        "id": "emerald-prestige-text-48",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "sans",
+        "x": 170,
+        "y": 214,
+        "w": 501.89,
+        "text": "This certificate is proudly presented to",
+        "fontSize": 14,
+        "color": "#bfd8cd"
+      },
+      {
+        "id": "emerald-prestige-text-49",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "palatino",
+        "x": 120,
+        "y": 244,
+        "w": 601.89,
+        "text": "{{name}}",
+        "fontSize": 50,
+        "bold": true,
+        "color": "#ffd977"
+      },
+      {
+        "id": "emerald-prestige-rect-50",
+        "type": "rect",
+        "x": 320.945,
+        "y": 330,
+        "w": 200,
+        "h": 2,
+        "fill": "#c9a855"
+      },
+      {
+        "id": "emerald-prestige-text-51",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "trebuchet",
+        "x": 170,
+        "y": 348,
+        "w": 501.89,
+        "text": "{{course}}",
+        "fontSize": 19,
+        "bold": true,
+        "color": "#ffd977"
+      },
+      {
+        "id": "emerald-prestige-text-52",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.5,
+        "fontFamily": "sans",
+        "x": 190,
+        "y": 390,
+        "w": 461.89,
+        "text": "for successfully completing the program and demonstrating outstanding dedication to professional growth and lifelong learning.",
+        "fontSize": 13,
+        "color": "#bfd8cd"
+      },
+      {
+        "id": "emerald-prestige-text-53",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "sans",
+        "x": 180,
+        "y": 447.28,
+        "w": 481.89,
+        "text": "Issued on {{issuedAt}}  ·  Certificate ID {{certId}}",
+        "fontSize": 11,
+        "color": "#bfd8cd"
+      },
+      {
+        "id": "emerald-prestige-text-54",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "tahoma",
+        "x": 180,
+        "y": 473.28,
+        "w": 481.89,
+        "text": "Valid until {{expiresAt}}",
+        "fontSize": 10,
+        "color": "#bfd8cd"
+      },
+      {
+        "id": "emerald-prestige-text-55",
+        "type": "text",
+        "align": "left",
+        "lineHeight": 1.25,
+        "fontFamily": "garamond",
+        "x": 64,
+        "y": 503.28,
+        "w": 260,
+        "text": "{{organization}}",
+        "fontSize": 13,
+        "bold": true,
+        "color": "#f5efdf"
+      },
+      {
+        "id": "emerald-prestige-qr-56",
+        "type": "qr",
+        "x": 711.89,
+        "y": 445.28,
+        "w": 86,
+        "h": 86,
+        "dark": "#ffd977"
+      }
+    ]
+  },
+  {
+    "name": "Sapphire Column",
+    "orientation": "portrait",
+    "background": {
+      "type": "color",
+      "color": "#ffffff"
+    },
+    "elements": [
+      {
+        "id": "sapphire-column-rect-57",
+        "type": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 132,
+        "h": 841.89,
+        "fill": "#1b2a52"
+      },
+      {
+        "id": "sapphire-column-rect-58",
+        "type": "rect",
+        "x": 132,
+        "y": 24,
+        "w": 439.28,
+        "h": 793.89,
+        "fill": "none",
+        "stroke": "#1b2a5233",
+        "strokeWidth": 1.5
+      },
+      {
+        "id": "sapphire-column-text-59",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.4,
+        "fontFamily": "verdana",
+        "x": 12,
+        "y": 64,
+        "w": 108,
+        "text": "ATOM CODE ACADEMY",
+        "fontSize": 15,
+        "bold": true,
+        "color": "#ffffff"
+      },
+      {
+        "id": "sapphire-column-rect-60",
+        "type": "rect",
+        "x": 20,
+        "y": 120,
+        "w": 92,
+        "h": 2,
+        "fill": "#ffffff"
+      },
+      {
+        "id": "sapphire-column-text-61",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "georgia",
+        "x": 176,
+        "y": 96,
+        "w": 395.28,
+        "text": "Certificate of Completion",
+        "fontSize": 36,
+        "bold": true,
+        "color": "#1b2a52"
+      },
+      {
+        "id": "sapphire-column-text-62",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "sans",
+        "x": 200,
+        "y": 196,
+        "w": 345.28,
+        "text": "presented with pride to",
+        "fontSize": 13,
+        "color": "#6f7788"
+      },
+      {
+        "id": "sapphire-column-text-63",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "garamond",
+        "x": 170,
+        "y": 228,
+        "w": 375.28,
+        "text": "{{name}}",
+        "fontSize": 42,
+        "bold": true,
+        "color": "#7700ff"
+      },
+      {
+        "id": "sapphire-column-rect-64",
+        "type": "rect",
+        "x": 217.64,
+        "y": 310,
+        "w": 160,
+        "h": 2,
+        "fill": "#2f5fd0"
+      },
+      {
+        "id": "sapphire-column-text-65",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "trebuchet",
+        "x": 180,
+        "y": 332,
+        "w": 355.28,
+        "text": "{{course}}",
+        "fontSize": 17,
+        "bold": true,
+        "color": "#1b2a52"
+      },
+      {
+        "id": "sapphire-column-text-66",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.55,
+        "fontFamily": "sans",
+        "x": 190,
+        "y": 380,
+        "w": 335.28,
+        "text": "for successfully completing the program and demonstrating outstanding dedication to professional growth and lifelong learning.",
+        "fontSize": 12.5,
+        "color": "#6f7788"
+      },
+      {
+        "id": "sapphire-column-text-67",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "sans",
+        "x": 180,
+        "y": 671.89,
+        "w": 355.28,
+        "text": "Issued on {{issuedAt}}  ·  {{certId}}",
+        "fontSize": 11,
+        "color": "#6f7788"
+      },
+      {
+        "id": "sapphire-column-text-68",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "tahoma",
+        "x": 180,
+        "y": 695.89,
+        "w": 355.28,
+        "text": "Valid until {{expiresAt}}",
+        "fontSize": 10,
+        "color": "#6f7788"
+      },
+      {
+        "id": "sapphire-column-text-69",
+        "type": "text",
+        "align": "left",
+        "lineHeight": 1.25,
+        "fontFamily": "georgia",
+        "x": 180,
+        "y": 733.89,
+        "w": 355.28,
+        "text": "{{organization}}",
+        "fontSize": 13,
+        "bold": true,
+        "color": "#1b2a52"
+      },
+      {
+        "id": "sapphire-column-qr-70",
+        "type": "qr",
+        "x": 463.28,
+        "y": 673.89,
+        "w": 84,
+        "h": 84,
+        "dark": "#1b2a52"
+      }
+    ]
+  },
+  {
+    "name": "Sunset Horizon",
+    "orientation": "landscape",
+    "background": {
+      "type": "gradient",
+      "gradient": {
+        "angle": 135,
+        "stops": [
+          {
+            "color": "#ff8a5c",
+            "pos": 0
+          },
+          {
+            "color": "#d6336c",
+            "pos": 100
+          }
+        ]
+      }
+    },
+    "elements": [
+      {
+        "id": "sunset-horizon-text-71",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "verdana",
+        "x": 120,
+        "y": 78,
+        "w": 601.89,
+        "text": "ATOM CODE ACADEMY",
+        "fontSize": 13,
+        "bold": true,
+        "color": "#ffd977"
+      },
+      {
+        "id": "sunset-horizon-text-72",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "palatino",
+        "x": 120,
+        "y": 118,
+        "w": 601.89,
+        "text": "Certificate of Achievement",
+        "fontSize": 46,
+        "bold": true,
+        "color": "#fff8f0"
+      },
+      {
+        "id": "sunset-horizon-text-73",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "sans",
+        "x": 170,
+        "y": 208,
+        "w": 501.89,
+        "text": "This certificate is proudly presented to",
+        "fontSize": 14,
+        "color": "#ffe3d0"
+      },
+      {
+        "id": "sunset-horizon-text-74",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "script",
+        "x": 120,
+        "y": 236,
+        "w": 601.89,
+        "text": "{{name}}",
+        "fontSize": 52,
+        "bold": true,
+        "color": "#ffffff"
+      },
+      {
+        "id": "sunset-horizon-rect-75",
+        "type": "rect",
+        "x": 330.945,
+        "y": 322,
+        "w": 180,
+        "h": 2,
+        "fill": "#ffd977"
+      },
+      {
+        "id": "sunset-horizon-text-76",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "trebuchet",
+        "x": 170,
+        "y": 340,
+        "w": 501.89,
+        "text": "{{course}}",
+        "fontSize": 19,
+        "bold": true,
+        "color": "#fff8f0"
+      },
+      {
+        "id": "sunset-horizon-text-77",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.5,
+        "fontFamily": "sans",
+        "x": 190,
+        "y": 382,
+        "w": 461.89,
+        "text": "for successfully completing the program and demonstrating outstanding dedication to professional growth and lifelong learning.",
+        "fontSize": 13,
+        "color": "#ffe3d0"
+      },
+      {
+        "id": "sunset-horizon-text-78",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "sans",
+        "x": 180,
+        "y": 455.28,
+        "w": 481.89,
+        "text": "Issued on {{issuedAt}}  ·  Certificate ID {{certId}}",
+        "fontSize": 11,
+        "color": "#ffe3d0"
+      },
+      {
+        "id": "sunset-horizon-text-79",
+        "type": "text",
+        "align": "left",
+        "lineHeight": 1.25,
+        "fontFamily": "palatino",
+        "x": 64,
+        "y": 505.28,
+        "w": 260,
+        "text": "{{organization}}",
+        "fontSize": 13,
+        "bold": true,
+        "color": "#fff8f0"
+      },
+      {
+        "id": "sunset-horizon-qr-80",
+        "type": "qr",
+        "x": 715.89,
+        "y": 451.28,
+        "w": 84,
+        "h": 84,
+        "dark": "#7a1030"
+      }
+    ]
+  },
+  {
+    "name": "Plum Ornament",
+    "orientation": "portrait",
+    "background": {
+      "type": "color",
+      "color": "#fbf6fc"
+    },
+    "elements": [
+      {
+        "id": "plum-ornament-rect-81",
+        "type": "rect",
+        "x": 24,
+        "y": 24,
+        "w": 547.28,
+        "h": 793.89,
+        "fill": "none",
+        "stroke": "#8b33ff",
+        "strokeWidth": 2
+      },
+      {
+        "id": "plum-ornament-rect-82",
+        "type": "rect",
+        "x": 34,
+        "y": 34,
+        "w": 527.28,
+        "h": 773.89,
+        "fill": "none",
+        "stroke": "#8b33ff44",
+        "strokeWidth": 1
+      },
+      {
+        "id": "plum-ornament-text-83",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "verdana",
+        "x": 100,
+        "y": 110,
+        "w": 395.28,
+        "text": "ATOM CODE ACADEMY",
+        "fontSize": 13,
+        "bold": true,
+        "color": "#8b33ff"
+      },
+      {
+        "id": "plum-ornament-text-84",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.2,
+        "fontFamily": "palatino",
+        "x": 100,
+        "y": 156,
+        "w": 395.28,
+        "text": "Certificate of Merit",
+        "fontSize": 40,
+        "bold": true,
+        "color": "#4a1d5e"
+      },
+      {
+        "id": "plum-ornament-text-85",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "sans",
+        "x": 130,
+        "y": 268,
+        "w": 335.28,
+        "text": "This certificate is proudly presented to",
+        "fontSize": 14,
+        "color": "#8a7d96"
+      },
+      {
+        "id": "plum-ornament-text-86",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "script",
+        "x": 90,
+        "y": 300,
+        "w": 415.28,
+        "text": "{{name}}",
+        "fontSize": 46,
+        "bold": true,
+        "color": "#7700ff"
+      },
+      {
+        "id": "plum-ornament-rect-87",
+        "type": "rect",
+        "x": 207.64,
+        "y": 402,
+        "w": 180,
+        "h": 2,
+        "fill": "#8b33ff"
+      },
+      {
+        "id": "plum-ornament-text-88",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "trebuchet",
+        "x": 130,
+        "y": 424,
+        "w": 335.28,
+        "text": "{{course}}",
+        "fontSize": 18,
+        "bold": true,
+        "color": "#4a1d5e"
+      },
+      {
+        "id": "plum-ornament-text-89",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.55,
+        "fontFamily": "sans",
+        "x": 150,
+        "y": 470,
+        "w": 295.28,
+        "text": "for successfully completing the program and demonstrating outstanding dedication to professional growth and lifelong learning.",
+        "fontSize": 12.5,
+        "color": "#8a7d96"
+      },
+      {
+        "id": "plum-ornament-text-90",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "sans",
+        "x": 120,
+        "y": 681.89,
+        "w": 355.28,
+        "text": "Issued on {{issuedAt}}  ·  Certificate ID {{certId}}",
+        "fontSize": 11,
+        "color": "#8a7d96"
+      },
+      {
+        "id": "plum-ornament-text-91",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "tahoma",
+        "x": 120,
+        "y": 707.89,
+        "w": 355.28,
+        "text": "Valid until {{expiresAt}}",
+        "fontSize": 10,
+        "color": "#8a7d96"
+      },
+      {
+        "id": "plum-ornament-text-92",
+        "type": "text",
+        "align": "left",
+        "lineHeight": 1.25,
+        "fontFamily": "palatino",
+        "x": 100,
+        "y": 749.89,
+        "w": 260,
+        "text": "{{organization}}",
+        "fontSize": 13,
+        "bold": true,
+        "color": "#4a1d5e"
+      },
+      {
+        "id": "plum-ornament-qr-93",
+        "type": "qr",
+        "x": 473.28,
+        "y": 673.89,
+        "w": 80,
+        "h": 80,
+        "dark": "#4a1d5e"
+      }
+    ]
+  },
+  {
+    "name": "Mono Slate",
+    "orientation": "landscape",
+    "background": {
+      "type": "color",
+      "color": "#10141c"
+    },
+    "elements": [
+      {
+        "id": "mono-slate-rect-94",
+        "type": "rect",
+        "x": 24,
+        "y": 24,
+        "w": 793.89,
+        "h": 547.28,
+        "fill": "none",
+        "stroke": "#39d98a",
+        "strokeWidth": 2
+      },
+      {
+        "id": "mono-slate-rect-95",
+        "type": "rect",
+        "x": 32,
+        "y": 32,
+        "w": 777.89,
+        "h": 531.28,
+        "fill": "none",
+        "stroke": "#39d98a44",
+        "strokeWidth": 1
+      },
+      {
+        "id": "mono-slate-text-96",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "verdana",
+        "x": 120,
+        "y": 84,
+        "w": 601.89,
+        "text": "ATOM CODE ACADEMY",
+        "fontSize": 13,
+        "bold": true,
+        "color": "#39d98a"
+      },
+      {
+        "id": "mono-slate-text-97",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "mono",
+        "x": 120,
+        "y": 126,
+        "w": 601.89,
+        "text": "// certificate_earned",
+        "fontSize": 44,
+        "bold": true,
+        "color": "#e8edf4"
+      },
+      {
+        "id": "mono-slate-text-98",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "sans",
+        "x": 170,
+        "y": 214,
+        "w": 501.89,
+        "text": "This certificate is proudly presented to",
+        "fontSize": 14,
+        "color": "#8b94a7"
+      },
+      {
+        "id": "mono-slate-text-99",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "mono",
+        "x": 120,
+        "y": 244,
+        "w": 601.89,
+        "text": "{{name}}",
+        "fontSize": 50,
+        "bold": true,
+        "color": "#39d98a"
+      },
+      {
+        "id": "mono-slate-rect-100",
+        "type": "rect",
+        "x": 320.945,
+        "y": 330,
+        "w": 200,
+        "h": 2,
+        "fill": "#39d98a"
+      },
+      {
+        "id": "mono-slate-text-101",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "mono",
+        "x": 170,
+        "y": 348,
+        "w": 501.89,
+        "text": "{{course}}",
+        "fontSize": 19,
+        "bold": true,
+        "color": "#7aa5ff"
+      },
+      {
+        "id": "mono-slate-text-102",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.5,
+        "fontFamily": "sans",
+        "x": 190,
+        "y": 390,
+        "w": 461.89,
+        "text": "for successfully completing the program and demonstrating outstanding dedication to professional growth and lifelong learning.",
+        "fontSize": 13,
+        "color": "#8b94a7"
+      },
+      {
+        "id": "mono-slate-text-103",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "sans",
+        "x": 180,
+        "y": 447.28,
+        "w": 481.89,
+        "text": "Issued on {{issuedAt}}  ·  Certificate ID {{certId}}",
+        "fontSize": 11,
+        "color": "#8b94a7"
+      },
+      {
+        "id": "mono-slate-text-104",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "tahoma",
+        "x": 180,
+        "y": 473.28,
+        "w": 481.89,
+        "text": "Valid until {{expiresAt}}",
+        "fontSize": 10,
+        "color": "#8b94a7"
+      },
+      {
+        "id": "mono-slate-text-105",
+        "type": "text",
+        "align": "left",
+        "lineHeight": 1.25,
+        "fontFamily": "mono",
+        "x": 64,
+        "y": 503.28,
+        "w": 260,
+        "text": "{{organization}}",
+        "fontSize": 13,
+        "bold": true,
+        "color": "#e8edf4"
+      },
+      {
+        "id": "mono-slate-qr-106",
+        "type": "qr",
+        "x": 711.89,
+        "y": 445.28,
+        "w": 86,
+        "h": 86,
+        "dark": "#e8edf4"
+      }
+    ]
+  },
+  {
+    "name": "Teal Modern",
+    "orientation": "landscape",
+    "background": {
+      "type": "color",
+      "color": "#ffffff"
+    },
+    "elements": [
+      {
+        "id": "teal-modern-rect-107",
+        "type": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 841.89,
+        "h": 118,
+        "fill": "#0e7c7b"
+      },
+      {
+        "id": "teal-modern-rect-108",
+        "type": "rect",
+        "x": 0,
+        "y": 499.28,
+        "w": 841.89,
+        "h": 96,
+        "fill": "#0a5c5b"
+      },
+      {
+        "id": "teal-modern-rect-109",
+        "type": "rect",
+        "x": 24,
+        "y": 142,
+        "w": 793.89,
+        "h": 333.28,
+        "fill": "none",
+        "stroke": "#0e7c7b33",
+        "strokeWidth": 1.5
+      },
+      {
+        "id": "teal-modern-text-110",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "trebuchet",
+        "x": 40,
+        "y": 34,
+        "w": 761.89,
+        "text": "ATOM CODE ACADEMY",
+        "fontSize": 14,
+        "bold": true,
+        "color": "#ffffff"
+      },
+      {
+        "id": "teal-modern-text-111",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "trebuchet",
+        "x": 120,
+        "y": 170,
+        "w": 601.89,
+        "text": "Certificate of Achievement",
+        "fontSize": 42,
+        "bold": true,
+        "color": "#0a3d3c"
+      },
+      {
+        "id": "teal-modern-text-112",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "sans",
+        "x": 170,
+        "y": 250,
+        "w": 501.89,
+        "text": "proudly awarded to",
+        "fontSize": 14,
+        "color": "#62756f"
+      },
+      {
+        "id": "teal-modern-text-113",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "georgia",
+        "x": 120,
+        "y": 278,
+        "w": 601.89,
+        "text": "{{name}}",
+        "fontSize": 48,
+        "bold": true,
+        "color": "#0e7c7b"
+      },
+      {
+        "id": "teal-modern-text-114",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "verdana",
+        "x": 170,
+        "y": 372,
+        "w": 501.89,
+        "text": "{{course}}",
+        "fontSize": 18,
+        "bold": true,
+        "color": "#0a3d3c"
+      },
+      {
+        "id": "teal-modern-text-115",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.5,
+        "fontFamily": "sans",
+        "x": 190,
+        "y": 410,
+        "w": 461.89,
+        "text": "for successfully completing the program and demonstrating outstanding dedication to professional growth and lifelong learning.",
+        "fontSize": 13,
+        "color": "#5a6b66"
+      },
+      {
+        "id": "teal-modern-text-116",
+        "type": "text",
+        "align": "left",
+        "lineHeight": 1.25,
+        "fontFamily": "sans",
+        "x": 180,
+        "y": 529.28,
+        "w": 421.89,
+        "text": "Issued {{issuedAt}} · {{certId}} · valid until {{expiresAt}}",
+        "fontSize": 11,
+        "color": "#cfe3e0"
+      },
+      {
+        "id": "teal-modern-text-117",
+        "type": "text",
+        "align": "left",
+        "lineHeight": 1.25,
+        "fontFamily": "trebuchet",
+        "x": 64,
+        "y": 465.28,
+        "w": 260,
+        "text": "{{organization}}",
+        "fontSize": 13,
+        "bold": true,
+        "color": "#0a3d3c"
+      },
+      {
+        "id": "teal-modern-qr-118",
+        "type": "qr",
+        "x": 713.89,
+        "y": 513.28,
+        "w": 64,
+        "h": 64,
+        "dark": "#ffffff"
+      }
+    ]
+  },
+  {
+    "name": "Ruby Honor",
+    "orientation": "portrait",
+    "background": {
+      "type": "gradient",
+      "gradient": {
+        "angle": 160,
+        "stops": [
+          {
+            "color": "#a4163a",
+            "pos": 0
+          },
+          {
+            "color": "#5e0b22",
+            "pos": 100
+          }
+        ]
+      }
+    },
+    "elements": [
+      {
+        "id": "ruby-honor-rect-119",
+        "type": "rect",
+        "x": 24,
+        "y": 24,
+        "w": 547.28,
+        "h": 793.89,
+        "fill": "none",
+        "stroke": "#ffd977",
+        "strokeWidth": 2
+      },
+      {
+        "id": "ruby-honor-rect-120",
+        "type": "rect",
+        "x": 34,
+        "y": 34,
+        "w": 527.28,
+        "h": 773.89,
+        "fill": "none",
+        "stroke": "#ffd97755",
+        "strokeWidth": 1
+      },
+      {
+        "id": "ruby-honor-text-121",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "verdana",
+        "x": 100,
+        "y": 110,
+        "w": 395.28,
+        "text": "ATOM CODE ACADEMY",
+        "fontSize": 13,
+        "bold": true,
+        "color": "#ffd977"
+      },
+      {
+        "id": "ruby-honor-text-122",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.2,
+        "fontFamily": "arialblack",
+        "x": 100,
+        "y": 156,
+        "w": 395.28,
+        "text": "Certificate of Honor",
+        "fontSize": 40,
+        "bold": true,
+        "color": "#ffffff"
+      },
+      {
+        "id": "ruby-honor-text-123",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "sans",
+        "x": 130,
+        "y": 268,
+        "w": 335.28,
+        "text": "This certificate is proudly presented to",
+        "fontSize": 14,
+        "color": "#f2cdd6"
+      },
+      {
+        "id": "ruby-honor-text-124",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "palatino",
+        "x": 90,
+        "y": 300,
+        "w": 415.28,
+        "text": "{{name}}",
+        "fontSize": 46,
+        "bold": true,
+        "color": "#ffd977"
+      },
+      {
+        "id": "ruby-honor-rect-125",
+        "type": "rect",
+        "x": 207.64,
+        "y": 402,
+        "w": 180,
+        "h": 2,
+        "fill": "#ffd977"
+      },
+      {
+        "id": "ruby-honor-text-126",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "trebuchet",
+        "x": 130,
+        "y": 424,
+        "w": 335.28,
+        "text": "{{course}}",
+        "fontSize": 18,
+        "bold": true,
+        "color": "#ffffff"
+      },
+      {
+        "id": "ruby-honor-text-127",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.55,
+        "fontFamily": "sans",
+        "x": 150,
+        "y": 470,
+        "w": 295.28,
+        "text": "for successfully completing the program and demonstrating outstanding dedication to professional growth and lifelong learning.",
+        "fontSize": 12.5,
+        "color": "#f2cdd6"
+      },
+      {
+        "id": "ruby-honor-text-128",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "sans",
+        "x": 120,
+        "y": 681.89,
+        "w": 355.28,
+        "text": "Issued on {{issuedAt}}  ·  Certificate ID {{certId}}",
+        "fontSize": 11,
+        "color": "#f2cdd6"
+      },
+      {
+        "id": "ruby-honor-text-129",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "tahoma",
+        "x": 120,
+        "y": 707.89,
+        "w": 355.28,
+        "text": "Valid until {{expiresAt}}",
+        "fontSize": 10,
+        "color": "#f2cdd6"
+      },
+      {
+        "id": "ruby-honor-text-130",
+        "type": "text",
+        "align": "left",
+        "lineHeight": 1.25,
+        "fontFamily": "arialblack",
+        "x": 100,
+        "y": 749.89,
+        "w": 260,
+        "text": "{{organization}}",
+        "fontSize": 13,
+        "bold": true,
+        "color": "#ffffff"
+      },
+      {
+        "id": "ruby-honor-qr-131",
+        "type": "qr",
+        "x": 473.28,
+        "y": 673.89,
+        "w": 80,
+        "h": 80,
+        "dark": "#3a0715"
+      }
+    ]
+  },
+  {
+    "name": "Ivory Classic",
+    "orientation": "landscape",
+    "background": {
+      "type": "color",
+      "color": "#fbf8ef"
+    },
+    "elements": [
+      {
+        "id": "ivory-classic-rect-132",
+        "type": "rect",
+        "x": 24,
+        "y": 24,
+        "w": 793.89,
+        "h": 547.28,
+        "fill": "none",
+        "stroke": "#a8823f",
+        "strokeWidth": 2
+      },
+      {
+        "id": "ivory-classic-rect-133",
+        "type": "rect",
+        "x": 32,
+        "y": 32,
+        "w": 777.89,
+        "h": 531.28,
+        "fill": "none",
+        "stroke": "#a8823f55",
+        "strokeWidth": 1
+      },
+      {
+        "id": "ivory-classic-text-134",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "verdana",
+        "x": 120,
+        "y": 84,
+        "w": 601.89,
+        "text": "ATOM CODE ACADEMY",
+        "fontSize": 13,
+        "bold": true,
+        "color": "#a8823f"
+      },
+      {
+        "id": "ivory-classic-text-135",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "georgia",
+        "x": 120,
+        "y": 126,
+        "w": 601.89,
+        "text": "Certificate of Completion",
+        "fontSize": 44,
+        "bold": true,
+        "color": "#3d2f1c"
+      },
+      {
+        "id": "ivory-classic-text-136",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "sans",
+        "x": 170,
+        "y": 214,
+        "w": 501.89,
+        "text": "This certificate is proudly presented to",
+        "fontSize": 14,
+        "color": "#7d7460"
+      },
+      {
+        "id": "ivory-classic-text-137",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "garamond",
+        "x": 120,
+        "y": 244,
+        "w": 601.89,
+        "text": "{{name}}",
+        "fontSize": 50,
+        "bold": true,
+        "color": "#7a5c1e"
+      },
+      {
+        "id": "ivory-classic-rect-138",
+        "type": "rect",
+        "x": 320.945,
+        "y": 330,
+        "w": 200,
+        "h": 2,
+        "fill": "#a8823f"
+      },
+      {
+        "id": "ivory-classic-text-139",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "trebuchet",
+        "x": 170,
+        "y": 348,
+        "w": 501.89,
+        "text": "{{course}}",
+        "fontSize": 19,
+        "bold": true,
+        "color": "#3d2f1c"
+      },
+      {
+        "id": "ivory-classic-text-140",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.5,
+        "fontFamily": "sans",
+        "x": 190,
+        "y": 390,
+        "w": 461.89,
+        "text": "for successfully completing the program and demonstrating outstanding dedication to professional growth and lifelong learning.",
+        "fontSize": 13,
+        "color": "#7d7460"
+      },
+      {
+        "id": "ivory-classic-text-141",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "sans",
+        "x": 180,
+        "y": 447.28,
+        "w": 481.89,
+        "text": "Issued on {{issuedAt}}  ·  Certificate ID {{certId}}",
+        "fontSize": 11,
+        "color": "#7d7460"
+      },
+      {
+        "id": "ivory-classic-text-142",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "tahoma",
+        "x": 180,
+        "y": 473.28,
+        "w": 481.89,
+        "text": "Valid until {{expiresAt}}",
+        "fontSize": 10,
+        "color": "#7d7460"
+      },
+      {
+        "id": "ivory-classic-text-143",
+        "type": "text",
+        "align": "left",
+        "lineHeight": 1.25,
+        "fontFamily": "georgia",
+        "x": 64,
+        "y": 503.28,
+        "w": 260,
+        "text": "{{organization}}",
+        "fontSize": 13,
+        "bold": true,
+        "color": "#3d2f1c"
+      },
+      {
+        "id": "ivory-classic-qr-144",
+        "type": "qr",
+        "x": 711.89,
+        "y": 445.28,
+        "w": 86,
+        "h": 86,
+        "dark": "#3d2f1c"
+      }
+    ]
+  },
+  {
+    "name": "Navy Crest",
+    "orientation": "portrait",
+    "background": {
+      "type": "color",
+      "color": "#122142"
+    },
+    "elements": [
+      {
+        "id": "navy-crest-rect-145",
+        "type": "rect",
+        "x": 24,
+        "y": 24,
+        "w": 547.28,
+        "h": 793.89,
+        "fill": "none",
+        "stroke": "#9fc0ff",
+        "strokeWidth": 2
+      },
+      {
+        "id": "navy-crest-rect-146",
+        "type": "rect",
+        "x": 34,
+        "y": 34,
+        "w": 527.28,
+        "h": 773.89,
+        "fill": "none",
+        "stroke": "#9fc0ff44",
+        "strokeWidth": 1
+      },
+      {
+        "id": "navy-crest-text-147",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "verdana",
+        "x": 100,
+        "y": 110,
+        "w": 395.28,
+        "text": "ATOM CODE ACADEMY",
+        "fontSize": 13,
+        "bold": true,
+        "color": "#9fc0ff"
+      },
+      {
+        "id": "navy-crest-text-148",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.2,
+        "fontFamily": "trebuchet",
+        "x": 100,
+        "y": 156,
+        "w": 395.28,
+        "text": "Certificate of Distinction",
+        "fontSize": 40,
+        "bold": true,
+        "color": "#eaf0ff"
+      },
+      {
+        "id": "navy-crest-text-149",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "sans",
+        "x": 130,
+        "y": 268,
+        "w": 335.28,
+        "text": "This certificate is proudly presented to",
+        "fontSize": 14,
+        "color": "#a8b4d8"
+      },
+      {
+        "id": "navy-crest-text-150",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "georgia",
+        "x": 90,
+        "y": 300,
+        "w": 415.28,
+        "text": "{{name}}",
+        "fontSize": 46,
+        "bold": true,
+        "color": "#9fc0ff"
+      },
+      {
+        "id": "navy-crest-rect-151",
+        "type": "rect",
+        "x": 207.64,
+        "y": 402,
+        "w": 180,
+        "h": 2,
+        "fill": "#9fc0ff"
+      },
+      {
+        "id": "navy-crest-text-152",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "trebuchet",
+        "x": 130,
+        "y": 424,
+        "w": 335.28,
+        "text": "{{course}}",
+        "fontSize": 18,
+        "bold": true,
+        "color": "#eaf0ff"
+      },
+      {
+        "id": "navy-crest-text-153",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.55,
+        "fontFamily": "sans",
+        "x": 150,
+        "y": 470,
+        "w": 295.28,
+        "text": "for successfully completing the program and demonstrating outstanding dedication to professional growth and lifelong learning.",
+        "fontSize": 12.5,
+        "color": "#a8b4d8"
+      },
+      {
+        "id": "navy-crest-text-154",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "sans",
+        "x": 120,
+        "y": 681.89,
+        "w": 355.28,
+        "text": "Issued on {{issuedAt}}  ·  Certificate ID {{certId}}",
+        "fontSize": 11,
+        "color": "#a8b4d8"
+      },
+      {
+        "id": "navy-crest-text-155",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "tahoma",
+        "x": 120,
+        "y": 707.89,
+        "w": 355.28,
+        "text": "Valid until {{expiresAt}}",
+        "fontSize": 10,
+        "color": "#a8b4d8"
+      },
+      {
+        "id": "navy-crest-text-156",
+        "type": "text",
+        "align": "left",
+        "lineHeight": 1.25,
+        "fontFamily": "trebuchet",
+        "x": 100,
+        "y": 749.89,
+        "w": 260,
+        "text": "{{organization}}",
+        "fontSize": 13,
+        "bold": true,
+        "color": "#eaf0ff"
+      },
+      {
+        "id": "navy-crest-qr-157",
+        "type": "qr",
+        "x": 473.28,
+        "y": 673.89,
+        "w": 80,
+        "h": 80,
+        "dark": "#eaf0ff"
+      }
+    ]
+  },
+  {
+    "name": "Forest Diploma",
+    "orientation": "landscape",
+    "background": {
+      "type": "gradient",
+      "gradient": {
+        "angle": 120,
+        "stops": [
+          {
+            "color": "#1d5c3f",
+            "pos": 0
+          },
+          {
+            "color": "#0d3b2e",
+            "pos": 100
+          }
+        ]
+      }
+    },
+    "elements": [
+      {
+        "id": "forest-diploma-text-158",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "verdana",
+        "x": 120,
+        "y": 78,
+        "w": 601.89,
+        "text": "ATOM CODE ACADEMY",
+        "fontSize": 13,
+        "bold": true,
+        "color": "#9fd6a8"
+      },
+      {
+        "id": "forest-diploma-text-159",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "garamond",
+        "x": 120,
+        "y": 118,
+        "w": 601.89,
+        "text": "Diploma of Completion",
+        "fontSize": 46,
+        "bold": true,
+        "color": "#f0f7f0"
+      },
+      {
+        "id": "forest-diploma-text-160",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "sans",
+        "x": 170,
+        "y": 208,
+        "w": 501.89,
+        "text": "This certificate is proudly presented to",
+        "fontSize": 14,
+        "color": "#cfe6d4"
+      },
+      {
+        "id": "forest-diploma-text-161",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "palatino",
+        "x": 120,
+        "y": 236,
+        "w": 601.89,
+        "text": "{{name}}",
+        "fontSize": 52,
+        "bold": true,
+        "color": "#ffffff"
+      },
+      {
+        "id": "forest-diploma-rect-162",
+        "type": "rect",
+        "x": 330.945,
+        "y": 322,
+        "w": 180,
+        "h": 2,
+        "fill": "#9fd6a8"
+      },
+      {
+        "id": "forest-diploma-text-163",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "trebuchet",
+        "x": 170,
+        "y": 340,
+        "w": 501.89,
+        "text": "{{course}}",
+        "fontSize": 19,
+        "bold": true,
+        "color": "#f0f7f0"
+      },
+      {
+        "id": "forest-diploma-text-164",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.5,
+        "fontFamily": "sans",
+        "x": 190,
+        "y": 382,
+        "w": 461.89,
+        "text": "for successfully completing the program and demonstrating outstanding dedication to professional growth and lifelong learning.",
+        "fontSize": 13,
+        "color": "#cfe6d4"
+      },
+      {
+        "id": "forest-diploma-text-165",
+        "type": "text",
+        "align": "center",
+        "lineHeight": 1.25,
+        "fontFamily": "sans",
+        "x": 180,
+        "y": 455.28,
+        "w": 481.89,
+        "text": "Issued on {{issuedAt}}  ·  Certificate ID {{certId}}",
+        "fontSize": 11,
+        "color": "#cfe6d4"
+      },
+      {
+        "id": "forest-diploma-text-166",
+        "type": "text",
+        "align": "left",
+        "lineHeight": 1.25,
+        "fontFamily": "garamond",
+        "x": 64,
+        "y": 505.28,
+        "w": 260,
+        "text": "{{organization}}",
+        "fontSize": 13,
+        "bold": true,
+        "color": "#f0f7f0"
+      },
+      {
+        "id": "forest-diploma-qr-167",
+        "type": "qr",
+        "x": 715.89,
+        "y": 451.28,
+        "w": 84,
+        "h": 84,
+        "dark": "#0d3b2e"
+      }
+    ]
+  }
+]

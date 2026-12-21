@@ -3,6 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import postgres from "postgres";
 import bcrypt from "bcryptjs";
+import seedTemplatesJson from "./seed-templates.json";
 
 /**
  * Postgres (Neon) client.
@@ -112,77 +113,13 @@ export async function seedIfEmpty(): Promise<void> {
   };
   const code = () => `ATOM-${grp()}-${grp()}-${grp()}`;
 
-  // ---- starter templates (identical designs to the original seed) ----
-  const T = {
-    aurora: {
-      name: "Aurora Violet",
-      orientation: "landscape",
-      background: {
-        type: "gradient",
-        gradient: { angle: 135, stops: [{ color: "#150b2e", pos: 0 }, { color: "#2a1258", pos: 45 }, { color: "#5b1bb8", pos: 100 }] },
-      },
-      elements: [
-        { id: "f1", type: "rect", x: 30, y: 30, w: 781.89, h: 535.28, stroke: "#b78cff", strokeWidth: 1.5 },
-        { id: "f2", type: "rect", x: 42, y: 42, w: 757.89, h: 511.28, stroke: "#4d2a86", strokeWidth: 0.8 },
-        { id: "t1", type: "text", x: 170.94, y: 118, w: 500, text: "CERTIFICATE OF COMPLETION", fontSize: 26, fontFamily: "sans", bold: true, color: "#e6d5ff", align: "center", lineHeight: 1.2 },
-        { id: "t2", type: "text", x: 220.94, y: 176, w: 400, text: "This certificate is proudly presented to", fontSize: 14, fontFamily: "sans", color: "#b9a3e8", align: "center" },
-        { id: "t3", type: "text", x: 120.94, y: 212, w: 600, text: "{{name}}", fontSize: 54, fontFamily: "serif", bold: true, color: "#ffffff", align: "center", lineHeight: 1.15 },
-        { id: "d1", type: "rect", x: 320.94, y: 300, w: 200, h: 2, fill: "#9d5cff" },
-        { id: "t4", type: "text", x: 220.94, y: 318, w: 400, text: "for successfully completing the program", fontSize: 14, fontFamily: "sans", color: "#b9a3e8", align: "center" },
-        { id: "t5", type: "text", x: 170.94, y: 346, w: 500, text: "{{course}}", fontSize: 26, fontFamily: "sans", bold: true, color: "#e9ddff", align: "center", lineHeight: 1.25 },
-        { id: "t6", type: "text", x: 220.94, y: 424, w: 400, text: "Issued on {{issuedAt}}", fontSize: 12, fontFamily: "sans", color: "#a48fd0", align: "center" },
-        { id: "t7", type: "text", x: 220.94, y: 446, w: 400, text: "{{certId}}", fontSize: 12, fontFamily: "mono", color: "#a48fd0", align: "center" },
-        { id: "t8", type: "text", x: 220.94, y: 486, w: 400, text: "{{organization}}", fontSize: 18, fontFamily: "serif", bold: true, color: "#ffffff", align: "center" },
-        { id: "t9", type: "text", x: 220.94, y: 516, w: 400, text: "Valid until {{expiresAt}}", fontSize: 11, fontFamily: "sans", color: "#8f76c4", align: "center" },
-        { id: "q1", type: "qr", x: 735, y: 470, w: 70, h: 70, dark: "#ffffff" },
-      ],
-    },
-    classic: {
-      name: "Classic Gold",
-      orientation: "landscape",
-      background: { type: "color", color: "#fbf8ef" },
-      elements: [
-        { id: "f1", type: "rect", x: 26, y: 26, w: 789.89, h: 543.28, stroke: "#b08d3e", strokeWidth: 3 },
-        { id: "f2", type: "rect", x: 38, y: 38, w: 765.89, h: 519.28, stroke: "#dfc793", strokeWidth: 1 },
-        { id: "t1", type: "text", x: 170.94, y: 108, w: 500, text: "CERTIFICATE", fontSize: 52, fontFamily: "serif", bold: true, color: "#233459", align: "center" },
-        { id: "t2", type: "text", x: 220.94, y: 182, w: 400, text: "OF ACHIEVEMENT", fontSize: 18, fontFamily: "serif", bold: true, color: "#9a7b2e", align: "center" },
-        { id: "t3", type: "text", x: 220.94, y: 226, w: 400, text: "This certificate is awarded to", fontSize: 13, fontFamily: "serif", color: "#6b6353", align: "center" },
-        { id: "t4", type: "text", x: 120.94, y: 252, w: 600, text: "{{name}}", fontSize: 46, fontFamily: "serif", bold: true, italic: true, color: "#233459", align: "center" },
-        { id: "d1", type: "rect", x: 310.94, y: 322, w: 220, h: 2, fill: "#c9a855" },
-        { id: "t5", type: "text", x: 220.94, y: 338, w: 400, text: "for outstanding achievement in", fontSize: 13, fontFamily: "serif", color: "#6b6353", align: "center" },
-        { id: "t6", type: "text", x: 170.94, y: 362, w: 500, text: "{{course}}", fontSize: 24, fontFamily: "sans", bold: true, color: "#2d4470", align: "center", lineHeight: 1.3 },
-        { id: "t7", type: "text", x: 90, y: 470, w: 250, text: "Date: {{issuedAt}}", fontSize: 12, fontFamily: "serif", color: "#6b6353", align: "left" },
-        { id: "t8", type: "text", x: 90, y: 492, w: 250, text: "Certificate ID: {{certId}}", fontSize: 11, fontFamily: "mono", color: "#8a8065", align: "left" },
-        { id: "d2", type: "rect", x: 520, y: 470, w: 180, h: 1.5, fill: "#c9a855" },
-        { id: "t9", type: "text", x: 470, y: 476, w: 280, text: "{{organization}}", fontSize: 14, fontFamily: "serif", bold: true, color: "#233459", align: "center" },
-        { id: "t10", type: "text", x: 470, y: 496, w: 280, text: "Authorized Signature", fontSize: 11, fontFamily: "serif", italic: true, color: "#6b6353", align: "center" },
-        { id: "q1", type: "qr", x: 700, y: 440, w: 80, h: 80, dark: "#233459" },
-      ],
-    },
-    minimal: {
-      name: "Minimal Violet — Portrait",
-      orientation: "portrait",
-      background: { type: "color", color: "#ffffff" },
-      elements: [
-        { id: "bar", type: "rect", x: 0, y: 0, w: 16, h: 841.89, fill: "#7700ff" },
-        { id: "t0", type: "text", x: 64, y: 90, w: 300, text: "ATOM CERTS", fontSize: 13, fontFamily: "sans", bold: true, color: "#7700ff", align: "left" },
-        { id: "t1", type: "text", x: 64, y: 120, w: 460, text: "Certificate of Completion", fontSize: 36, fontFamily: "serif", bold: true, color: "#17131f", align: "left", lineHeight: 1.2 },
-        { id: "t2", type: "text", x: 64, y: 196, w: 300, text: "This certifies that", fontSize: 14, fontFamily: "sans", color: "#6f6880", align: "left" },
-        { id: "t3", type: "text", x: 64, y: 222, w: 460, text: "{{name}}", fontSize: 40, fontFamily: "sans", bold: true, color: "#17131f", align: "left", lineHeight: 1.15 },
-        { id: "t4", type: "text", x: 64, y: 286, w: 300, text: "has successfully completed", fontSize: 14, fontFamily: "sans", color: "#6f6880", align: "left" },
-        { id: "t5", type: "text", x: 64, y: 312, w: 460, text: "{{course}}", fontSize: 22, fontFamily: "sans", bold: true, color: "#5e00cc", align: "left", lineHeight: 1.3 },
-        { id: "t6", type: "text", x: 64, y: 366, w: 440, text: "a professional program combining hands-on practice, mentor-led reviews and a capstone project, with all assessments passed to the required standard.", fontSize: 12.5, fontFamily: "sans", color: "#6f6880", align: "left", lineHeight: 1.6 },
-        { id: "d1", type: "rect", x: 64, y: 452, w: 120, h: 1.5, fill: "#7700ff" },
-        { id: "t7", type: "text", x: 64, y: 478, w: 400, text: "ISSUED {{issuedAt}}", fontSize: 11, fontFamily: "sans", bold: true, color: "#17131f", align: "left" },
-        { id: "t8", type: "text", x: 64, y: 498, w: 400, text: "VALID UNTIL {{expiresAt}}", fontSize: 11, fontFamily: "sans", color: "#6f6880", align: "left" },
-        { id: "t9", type: "text", x: 64, y: 518, w: 400, text: "{{certId}}", fontSize: 11, fontFamily: "mono", color: "#6f6880", align: "left" },
-        { id: "t10", type: "text", x: 64, y: 756, w: 300, text: "{{organization}}", fontSize: 13, fontFamily: "sans", bold: true, color: "#17131f", align: "left" },
-        { id: "t11", type: "text", x: 64, y: 776, w: 320, text: "Verify authenticity at the address encoded in this QR code", fontSize: 10, fontFamily: "sans", color: "#9c93ad", align: "left", lineHeight: 1.5 },
-        { id: "q1", type: "qr", x: 460, y: 700, w: 80, h: 80, dark: "#17131f" },
-      ],
-    },
-  };
-  const templates = Object.values(T).map((t) => ({ id: crypto.randomUUID(), ...t }));
+  // ---- all 13 certificate templates (shared canonical seed data) ----
+  // src/lib/seed-templates.json is the single source of truth; prisma/seed.mjs
+  // (npm run db:seed) upserts the same set for production deployments.
+  const templates = (seedTemplatesJson as { name: string; orientation: string; background: unknown; elements: unknown[] }[]).map((t) => ({
+    id: crypto.randomUUID(),
+    ...t,
+  }));
   const tIns = multiRowInsert(
     "templates",
     "id, name, orientation, background, elements, created_at, updated_at",
@@ -190,7 +127,16 @@ export async function seedIfEmpty(): Promise<void> {
   );
   await sql.unsafe(tIns.text, tIns.params as never[]);
 
-  // ---- demo certificates (68, deterministic) ----
+  // ---- demo certificates (68, deterministic) — DEV ONLY ----
+  // Production deployments start with a clean slate; set DEMO_SEED=1 to force them.
+  const demo = process.env.NODE_ENV !== "production" || process.env.DEMO_SEED === "1";
+  if (!demo) {
+    await sql`INSERT INTO audit_log (ts, actor, action, detail) VALUES (${now}, ${ADMIN_EMAIL}, ${"seed"}, ${"initial seed: admin + settings + 13 templates"})`;
+    console.log(`[db] seeded (production): admin=${ADMIN_EMAIL}, templates=${templates.length}, certificates=0`);
+    return;
+  }
+
+  {
   const NAMES = [
     "Amelia Charlotte Reyes", "Marcus Jonathan Lee", "Priya Raghavan", "Daniel Osei",
     "Sofia Martinez-Clark", "Kenji Watanabe", "Fatima Al-Rashid", "Lucas Bennett",
@@ -253,6 +199,7 @@ export async function seedIfEmpty(): Promise<void> {
   await sql.unsafe(aIns.text, aIns.params as never[]);
 
   console.log(`[db] seeded: admin=${ADMIN_EMAIL}, templates=${templates.length}, certificates=${certRows.length}`);
+  }
 }
 
 // ---- settings / audit / misc ----

@@ -1,0 +1,117 @@
+// Atom Certs — Prisma schema.
+//
+// This schema mirrors the production database exactly (Neon PostgreSQL).
+// The app's runtime data layer uses postgres.js (src/lib/db.ts); Prisma owns
+// schema management: migrations (prisma/migrations) and seeding (prisma/seed.mjs).
+//
+// Notes
+// - Epoch timestamps are BigInt (BIGINT, milliseconds) to match the app's
+//   Date.now()-based logic.
+// - CHECK constraints and the partial index on certificates(expires_at) are not
+//   expressible in the Prisma DSL; they live in the initial migration SQL
+//   (prisma/migrations/0_init) and in src/lib/schema.sql (boot-time safety net).
+// - admin email uniqueness is a functional unique index on lower(email),
+//   declared here via a raw SQL note and created in migration 0_init.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_DATABASE_URL") // unbounced (non-pooler) URL for migrations
+}
+
+model Admin {
+  id             String   @id @db.Text
+  email          String   @db.Text
+  passwordHash   String   @map("password_hash") @db.Text
+  name           String   @default("Administrator") @db.Text
+  failedAttempts Int      @default(0) @map("failed_attempts")
+  lockoutUntil   BigInt?  @map("lockout_until")
+  createdAt      BigInt   @map("created_at")
+  updatedAt      BigInt   @map("updated_at")
+
+  // NOTE: uniqueness is enforced by the functional index
+  //   uq_admins_email_lower ON admins (lower(email))
+  // created in migration 0_init. The Prisma DSL cannot express functional
+  // indexes, so `migrate diff` reports it as drift — do not let a generated
+  // migration drop it; re-add it there instead.
+
+  @@map("admins")
+}
+
+model Template {
+  id         String   @id @db.Text
+  name       String   @db.Text
+  orientation String  @default("landscape") @db.Text
+  background String   @db.Text // JSON
+  elements   String   @db.Text // JSON
+  createdAt  BigInt   @map("created_at")
+  updatedAt  BigInt   @map("updated_at")
+  batches    Batch[]
+  certificates Certificate[]
+
+  @@index([updatedAt(sort: Desc)], map: "idx_templates_updated")
+  @@map("templates")
+}
+
+model Batch {
+  id        String   @id @db.Text
+  mode      String   @db.Text // 'single' | 'bulk'
+  count     Int
+  templateId String? @map("template_id") @db.Text
+  createdBy String?  @map("created_by") @db.Text
+  createdAt BigInt   @map("created_at")
+  template  Template? @relation(fields: [templateId], references: [id], onDelete: SetNull, onUpdate: NoAction)
+  certificates Certificate[]
+
+  @@index([createdAt(sort: Desc)], map: "idx_batches_created")
+  @@map("batches")
+}
+
+model Certificate {
+  id             String  @id @db.Text
+  code           String  @unique(map: "uq_certificates_code") @db.Text
+  recipientName  String  @map("recipient_name") @db.Text
+  recipientEmail String? @map("recipient_email") @db.Text
+  course         String? @db.Text
+  templateId     String  @map("template_id") @db.Text
+  issuedAt       BigInt  @map("issued_at")
+  expiresAt      BigInt? @map("expires_at")
+  status         String  @default("active") @db.Text // 'active' | 'revoked'
+  revokedAt      BigInt? @map("revoked_at")
+  revokedReason  String? @map("revoked_reason") @db.Text
+  revokedBy      String? @map("revoked_by") @db.Text
+  batchId        String? @map("batch_id") @db.Text
+  meta           String? @db.Text // JSON
+  createdBy      String? @map("created_by") @db.Text
+  template       Template @relation(fields: [templateId], references: [id], onDelete: Restrict, onUpdate: NoAction)
+  batch          Batch?   @relation(fields: [batchId], references: [id], onDelete: SetNull, onUpdate: NoAction)
+
+  @@index([issuedAt(sort: Desc)], map: "idx_cert_issued_at")
+  @@index([templateId], map: "idx_cert_template")
+  @@index([status], map: "idx_cert_status")
+  @@index([batchId], map: "idx_cert_batch")
+  @@map("certificates")
+}
+
+model Setting {
+  key   String @id @db.Text
+  value String @db.Text
+
+  @@map("settings")
+}
+
+model AuditLog {
+  id     BigInt  @id @default(autoincrement()) @db.BigInt
+  ts     BigInt
+  actor  String? @db.Text
+  action String  @db.Text
+  detail String? @db.Text
+
+  @@index([ts(sort: Desc)], map: "idx_audit_ts")
+  @@index([action], map: "idx_audit_action")
+  @@map("audit_log")
+}
